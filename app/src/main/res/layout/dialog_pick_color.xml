@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chọn màu cho tag"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:paddingBottom="24dp"/>
+
+    <!-- Hàng 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="12dp">
+
+        <View
+            android:id="@+id/color_red"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#F44336"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_pink"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#E91E63"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_purple"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#9C27B0"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_deep_purple"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#673AB7"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Hàng 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="12dp">
+
+        <View
+            android:id="@+id/color_indigo"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#3F51B5"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_blue"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#2196F3"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_light_blue"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#03A9F4"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_cyan"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#00BCD4"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Hàng 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="12dp">
+
+        <View
+            android:id="@+id/color_teal"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#009688"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_green"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#4CAF50"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_light_green"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#8BC34A"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_lime"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#CDDC39"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Hàng 4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="12dp">
+
+        <View
+            android:id="@+id/color_yellow"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#FFEB3B"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_amber"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#FFC107"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_orange"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#FF9800"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_deep_orange"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#FF5722"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Hàng 5 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="24dp">
+
+        <View
+            android:id="@+id/color_brown"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#795548"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_grey"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#9E9E9E"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_blue_grey"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#607D8B"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:id="@+id/color_black"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="#000000"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Nút Hủy -->
+    <TextView
+        android:id="@+id/btn_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="HỦY"
+        android:textSize="16sp"
+        android:textColor="#2196F3"
+        android:textStyle="bold"
+        android:padding="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>
